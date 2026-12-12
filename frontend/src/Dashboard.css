@@ -1,0 +1,163 @@
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #080d1b;
+  color: #f5f7ff;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 30px 20px;
+  background: #111a30;
+  border-right: 1px solid #293451;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 21px;
+  margin-bottom: 45px;
+}
+
+.sidebar h2 span {
+  color: #8585ff;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: #aab3ca;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 8px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  color: white;
+  background: #29365a;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #8994ae;
+  font-size: 12px;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 40px;
+  min-width: 0;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  gap: 15px;
+}
+
+.dashboard-header h1 {
+  font-size: 30px;
+}
+
+.dashboard-header p {
+  color: #aab3ca;
+  margin-top: 8px;
+}
+
+.admin-label {
+  background: #222f4e;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #aeb5ff;
+  font-size: 13px;
+}
+
+.welcome-card {
+  background: linear-gradient(120deg, #403c91, #245e91);
+  padding: 35px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.welcome-card p:first-child {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.welcome-card h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dash-card {
+  background: #141e35;
+  border: 1px solid #293451;
+  border-radius: 13px;
+  padding: 25px;
+}
+
+.dash-card span {
+  font-size: 28px;
+}
+
+.dash-card h3 {
+  margin-top: 15px;
+}
+
+.dash-card p {
+  color: #aab3ca;
+  margin: 12px 0 20px;
+}
+
+.dash-card button {
+  background: #6864dc;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 750px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-main {
+    padding: 22px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,16 @@
+# Java / Spring Boot
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# Environment and IDE files
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
